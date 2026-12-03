@@ -6,8 +6,15 @@ impl Solution {
         let mut right = nums.len().saturating_sub(1));
 
         while left < right {
-            let mut s = left
+            let s = nums[left] + nums[right];
+            if s < k {
+                best = best.max(s);
+                left += 1;
+            } else {
+                right += 1;
+            }
         }
+        best
 
     }
 }
