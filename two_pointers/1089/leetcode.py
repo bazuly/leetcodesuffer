@@ -10,5 +10,6 @@ class Solution:
             out.append(num)
             if num == 0:
                 out.append(0)
+
         for i in range(n):
             arr[i] = out[i]
